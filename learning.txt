@@ -1,0 +1,5 @@
+I’ve developed hands-on skills using GitHub, including version control with Git,
+ managing repositories, and collaborating on projects through branches and pull requests. 
+I’ve learned how to track changes efficiently, resolve conflicts, and maintain clean, 
+organized code history. Overall, GitHub has strengthened my ability to work like a real-world developer,
+ building projects in a structured and collaborative way.
